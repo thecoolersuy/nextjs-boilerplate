@@ -13,10 +13,13 @@ export default function Page() {
         width={500}
         alt="Placeholder"
       />
-      <img
-        src="/dogesh.jpg"
-        alt="Placeholder"
-      ></img>
+      <Image
+        src="https://media1.tenor.com/m/pxtzK-3cSr0AAAAd/dancing-dog-ai.gif"
+        height={708}
+        width={502}
+        alt="A dog dancing in front of a fish tank"
+      />
+      <img src="/dogesh.jpg" alt="Placeholder"></img>
     </div>
   );
 }

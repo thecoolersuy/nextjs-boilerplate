@@ -8,9 +8,13 @@ const nextConfig: NextConfig = {
         hostname: "media.tenor.com",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "media1.tenor.com",
+        pathname: "/**",
+      },
     ],
   },
-  // keep the rest of your config
 };
 
 export default nextConfig;

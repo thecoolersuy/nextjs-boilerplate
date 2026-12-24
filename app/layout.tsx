@@ -23,9 +23,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <div className="p-8 border"> Global Header</div>
-      <body className="min-h-full flex flex-col">{children}</body>
-      <div className="p-8 border">Global Footer</div>
+      <body>
+        <div className="p-8 border">Global Header</div>
+        {children}
+        <div className="p-8 border">Global Footer</div>
+      </body>
     </html>
   );
 }

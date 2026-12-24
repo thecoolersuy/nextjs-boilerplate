@@ -1,8 +1,7 @@
-"use server";
-
 import { action } from "./action";
 
-export default function ServerLinkPage() {
+export default async function ServerLinkPage() {
+    console.log("ServerLinkPage rendered");
   return (
     <form action={action} className="flex flex-col gap-4">
       <button type="submit" className="btn btn-primary">
